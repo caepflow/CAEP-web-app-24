@@ -1,0 +1,14 @@
+id: 154a1666-919f-455a-b5d9-56330274f9cd
+name: ScenarioStateMachine
+type: scenario-states
+description: Example of a state machine for the scenario
+scenario: 7a37943f-444a-4eff-b0c1-352c7e2d081f
+states:
+- name: start
+  id: e34e6e5f-aa4a-5416-a2e6-e4ae2ea48a85
+- name: browse
+  id: f3faa71e-a7cf-5e66-81e6-e813d8d55bd3
+transitions:
+- from: e34e6e5f-aa4a-5416-a2e6-e4ae2ea48a85
+  to: f3faa71e-a7cf-5e66-81e6-e813d8d55bd3
+  id: 7acfaa58-9e70-50da-a55b-7eb30d8cc9fd

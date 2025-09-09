@@ -1,0 +1,5 @@
+id: 48ef4afa-b87c-4e6d-a185-4d1d8eb70adf
+type: database
+provider: sqlserver
+name: Database
+description: Example of database with SQL Server as provider
